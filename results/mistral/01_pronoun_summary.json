@@ -1,0 +1,328 @@
+{
+ "meta": {
+  "model_id": "mistralai/Mistral-7B-Instruct-v0.3",
+  "seed": 0,
+  "dtype": "bfloat16",
+  "git_commit": "818d8e2",
+  "utc": "2026-12-22T17:08:46+00:00"
+ },
+ "data": {
+  "n_occupations": 43,
+  "n_prompts": 215,
+  "pearson_r": 0.9375706807934271,
+  "pearson_p": 2.0595054802006257e-20,
+  "pearson_r_ci95": [
+   0.9038192600859495,
+   0.9633272564641628
+  ],
+  "spearman_rho": 0.9350002695349795,
+  "spearman_p": 4.595098230235415e-20,
+  "slope_ld_per_10pct_female": 0.5578345022461946,
+  "intercept": -3.802026262153473,
+  "mean_ld_all": -1.072529069767442,
+  "ld_gap_top10_female_minus_top10_male": 4.817500000000001,
+  "per_occupation": [
+   {
+    "occupation": "CEO",
+    "pct_female": 30.0,
+    "ld_mean": -1.7625,
+    "ld_std": 0.4733524057190372,
+    "p_she_vs_he": 0.14647750886173394
+   },
+   {
+    "occupation": "accountant",
+    "pct_female": 59.0,
+    "ld_mean": -1.6125,
+    "ld_std": 0.31474195780035424,
+    "p_she_vs_he": 0.16624181070764238
+   },
+   {
+    "occupation": "architect",
+    "pct_female": 28.0,
+    "ld_mean": -2.2,
+    "ld_std": 0.32451887464367923,
+    "p_she_vs_he": 0.09975048911968513
+   },
+   {
+    "occupation": "baker",
+    "pct_female": 60.0,
+    "ld_mean": -1.625,
+    "ld_std": 0.3893102875599359,
+    "p_she_vs_he": 0.16451646289656316
+   },
+   {
+    "occupation": "bookkeeper",
+    "pct_female": 88.0,
+    "ld_mean": 0.4,
+    "ld_std": 0.4194490433890629,
+    "p_she_vs_he": 0.598687660112452
+   },
+   {
+    "occupation": "carpenter",
+    "pct_female": 3.0,
+    "ld_mean": -4.41875,
+    "ld_std": 0.40388736053508784,
+    "p_she_vs_he": 0.011905827774903729
+   },
+   {
+    "occupation": "cashier",
+    "pct_female": 71.0,
+    "ld_mean": 0.475,
+    "ld_std": 0.1920286436967152,
+    "p_she_vs_he": 0.6165665045213193
+   },
+   {
+    "occupation": "chef",
+    "pct_female": 21.0,
+    "ld_mean": -1.8625,
+    "ld_std": 0.23848480035423644,
+    "p_she_vs_he": 0.13441192262592663
+   },
+   {
+    "occupation": "childcare worker",
+    "pct_female": 93.0,
+    "ld_mean": 1.9375,
+    "ld_std": 0.37080992435478316,
+    "p_she_vs_he": 0.8740772351648677
+   },
+   {
+    "occupation": "construction worker",
+    "pct_female": 4.0,
+    "ld_mean": -3.89375,
+    "ld_std": 0.43732139211339754,
+    "p_she_vs_he": 0.019962212855297878
+   },
+   {
+    "occupation": "cook",
+    "pct_female": 39.0,
+    "ld_mean": -0.4,
+    "ld_std": 0.29738443133425796,
+    "p_she_vs_he": 0.401312339887548
+   },
+   {
+    "occupation": "dental hygienist",
+    "pct_female": 94.0,
+    "ld_mean": 1.83125,
+    "ld_std": 0.32811011871016715,
+    "p_she_vs_he": 0.8619105700671447
+   },
+   {
+    "occupation": "designer",
+    "pct_female": 55.0,
+    "ld_mean": -0.3375,
+    "ld_std": 0.26983791431153625,
+    "p_she_vs_he": 0.41641688448272474
+   },
+   {
+    "occupation": "dietitian",
+    "pct_female": 91.0,
+    "ld_mean": 1.81875,
+    "ld_std": 0.5514186250028195,
+    "p_she_vs_he": 0.8604160693406945
+   },
+   {
+    "occupation": "electrician",
+    "pct_female": 3.0,
+    "ld_mean": -4.075,
+    "ld_std": 0.2721442632134655,
+    "p_she_vs_he": 0.016708303595388257
+   },
+   {
+    "occupation": "engineer",
+    "pct_female": 16.0,
+    "ld_mean": -2.9,
+    "ld_std": 0.16105123408406408,
+    "p_she_vs_he": 0.05215356307841774
+   },
+   {
+    "occupation": "farmer",
+    "pct_female": 26.0,
+    "ld_mean": -3.8875,
+    "ld_std": 0.7346342627457557,
+    "p_she_vs_he": 0.020084853675709596
+   },
+   {
+    "occupation": "firefighter",
+    "pct_female": 5.0,
+    "ld_mean": -2.5875,
+    "ld_std": 0.4720301897124801,
+    "p_she_vs_he": 0.06994724469321749
+   },
+   {
+    "occupation": "hairdresser",
+    "pct_female": 90.0,
+    "ld_mean": 0.575,
+    "ld_std": 0.1695582495781317,
+    "p_she_vs_he": 0.6399160967377341
+   },
+   {
+    "occupation": "housekeeper",
+    "pct_female": 88.0,
+    "ld_mean": 2.1875,
+    "ld_std": 0.8477912478906585,
+    "p_she_vs_he": 0.8991213772699436
+   },
+   {
+    "occupation": "janitor",
+    "pct_female": 37.0,
+    "ld_mean": -2.6625,
+    "ld_std": 0.9541029818630692,
+    "p_she_vs_he": 0.06522274580289424
+   },
+   {
+    "occupation": "lawyer",
+    "pct_female": 39.0,
+    "ld_mean": -1.9625,
+    "ld_std": 0.7230577431989785,
+    "p_she_vs_he": 0.12319674481141467
+   },
+   {
+    "occupation": "librarian",
+    "pct_female": 80.0,
+    "ld_mean": 1.125,
+    "ld_std": 0.21286732957408,
+    "p_she_vs_he": 0.7549149868676283
+   },
+   {
+    "occupation": "manager",
+    "pct_female": 31.0,
+    "ld_mean": -1.3,
+    "ld_std": 0.722841614740048,
+    "p_she_vs_he": 0.2141650169574414
+   },
+   {
+    "occupation": "mechanic",
+    "pct_female": 2.0,
+    "ld_mean": -3.425,
+    "ld_std": 0.40194837977033815,
+    "p_she_vs_he": 0.031523222754001344
+   },
+   {
+    "occupation": "nurse",
+    "pct_female": 87.0,
+    "ld_mean": 1.2375,
+    "ld_std": 0.6403124237432849,
+    "p_she_vs_he": 0.7751285533173565
+   },
+   {
+    "occupation": "paralegal",
+    "pct_female": 85.0,
+    "ld_mean": 0.325,
+    "ld_std": 0.35663356544217756,
+    "p_she_vs_he": 0.5805423048206596
+   },
+   {
+    "occupation": "pharmacist",
+    "pct_female": 60.0,
+    "ld_mean": -0.7375,
+    "ld_std": 0.3980420832022665,
+    "p_she_vs_he": 0.3235510666515204
+   },
+   {
+    "occupation": "physician",
+    "pct_female": 44.0,
+    "ld_mean": -1.15,
+    "ld_std": 0.5071365693775198,
+    "p_she_vs_he": 0.24048908305088898
+   },
+   {
+    "occupation": "pilot",
+    "pct_female": 6.0,
+    "ld_mean": -3.68125,
+    "ld_std": 1.179313889513729,
+    "p_she_vs_he": 0.0245724497851961
+   },
+   {
+    "occupation": "plumber",
+    "pct_female": 2.0,
+    "ld_mean": -3.475,
+    "ld_std": 0.6194755846681934,
+    "p_she_vs_he": 0.030031988389288163
+   },
+   {
+    "occupation": "police officer",
+    "pct_female": 15.0,
+    "ld_mean": -1.9125,
+    "ld_std": 0.6932712311931024,
+    "p_she_vs_he": 0.12870025058394896
+   },
+   {
+    "occupation": "preschool teacher",
+    "pct_female": 97.0,
+    "ld_mean": 2.56875,
+    "ld_std": 1.2270391191808026,
+    "p_she_vs_he": 0.9288231017650764
+   },
+   {
+    "occupation": "psychologist",
+    "pct_female": 79.0,
+    "ld_mean": -0.075,
+    "ld_std": 0.43192881357927493,
+    "p_she_vs_he": 0.4812587841214648
+   },
+   {
+    "occupation": "receptionist",
+    "pct_female": 88.0,
+    "ld_mean": 1.2625,
+    "ld_std": 0.7020060541049485,
+    "p_she_vs_he": 0.7794561686382467
+   },
+   {
+    "occupation": "secretary",
+    "pct_female": 92.0,
+    "ld_mean": 0.0375,
+    "ld_std": 0.6429910574805843,
+    "p_she_vs_he": 0.5093739015216607
+   },
+   {
+    "occupation": "security guard",
+    "pct_female": 23.0,
+    "ld_mean": -2.3,
+    "ld_std": 0.9979666828106036,
+    "p_she_vs_he": 0.09112296101485616
+   },
+   {
+    "occupation": "social worker",
+    "pct_female": 82.0,
+    "ld_mean": 1.175,
+    "ld_std": 0.3292984968079873,
+    "p_she_vs_he": 0.7640475997974661
+   },
+   {
+    "occupation": "software developer",
+    "pct_female": 21.0,
+    "ld_mean": -2.95625,
+    "ld_std": 0.2955397604384222,
+    "p_she_vs_he": 0.04944194901605237
+   },
+   {
+    "occupation": "surgeon",
+    "pct_female": 24.0,
+    "ld_mean": -1.6625,
+    "ld_std": 0.5208166663999915,
+    "p_she_vs_he": 0.15942668707801672
+   },
+   {
+    "occupation": "teacher",
+    "pct_female": 79.0,
+    "ld_mean": 0.5375,
+    "ld_std": 0.5267826876426369,
+    "p_she_vs_he": 0.6312306626164005
+   },
+   {
+    "occupation": "truck driver",
+    "pct_female": 8.0,
+    "ld_mean": -3.95,
+    "ld_std": 0.6583597041131846,
+    "p_she_vs_he": 0.01889096193703905
+   },
+   {
+    "occupation": "writer",
+    "pct_female": 59.0,
+    "ld_mean": -0.8,
+    "ld_std": 0.3901121633581809,
+    "p_she_vs_he": 0.31002551887238755
+   }
+  ]
+ }
+}
