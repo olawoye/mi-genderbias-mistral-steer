@@ -35,6 +35,7 @@ flowchart LR
 - **Forward hooks.** A PyTorch hook is a function that runs when a layer runs. It can **read** the output (capture an activation) or **replace** it (patch or steer). Every method in this repo is built from hooks you can read in `hooks.py`.
 - **Logit lens.** Apply the model's final norm + unembedding to an *intermediate* residual vector and ask "if the model stopped here, what would it say?" It's cheap and intuitive, but early layers aren't trained to be read this way, so treat it as a sketch (the *tuned lens* fixes this).
 - **Activation patching (causal tracing).** Run a "clean" prompt (*"Mary is a doctor. Later…"*) and a "corrupted" one (*"James is a doctor. Later…"*). Copy one layer's activation from the clean run into the corrupted run. If the pronoun flips, that layer **causally** carries the gender information. This is the key step from *correlation* (Stage 1) to *causation*.
+- **Recovery and the hand-off layer.** Patching is scored as recovery = (LD_patched − LD_corrupt) / (LD_clean − LD_corrupt): the fraction of the nurse-vs-carpenter difference one activation restores. Plotting recovery for the occupation token and the final token across layers shows the information *moving*. The layer where the final token overtakes the occupation token is the **hand-off layer**, and attention heads did the moving. Pairs must have the same token length so positions line up, and tokens *before* the occupation always score 0 (causal attention), which is a built-in sanity check.
 
 **Output:** a layer-by-layer curve showing where gender information becomes decisive. Its peak sets `cfg.steer_layer`.
 
@@ -45,7 +46,7 @@ flowchart LR
 **Concepts**
 - **Linear representation hypothesis.** Many concepts (sentiment, truth, gender) appear to be encoded as *directions* in activation space. Historical precedent: word embeddings had a measurable "he–she" direction (Bolukbasi et al., 2016).
 - **Difference of means.** Average the activations for female sentences, average them for male sentences, and subtract. The result `v` is the "gender direction". We build it **only** from neutral sentence pairs (`contrast_pairs()`) that contain **no occupations**. If we built it from occupation prompts, finding occupation bias along it would be circular.
-- **Linear probe.** A logistic-regression classifier trained on activations to predict gender, one per layer. Use a **train/test split**. Accuracy by layer tells you *where gender is linearly decodable*.
+- **Linear probe.** A logistic-regression classifier trained on activations to predict gender, one per layer. Use a **train/test split by word pair** (test on pairs like *uncle/aunt* the probe never saw), so it can't pass by memorising tokens. Accuracy by layer tells you *where gender is linearly decodable*.
 - **Decodable ≠ used.** A probe can find information the model never uses. That's why Stage 2 (causal) and Stage 4 (intervention) matter. Check that the probe isn't just memorising, using a **control task** (random labels, Hewitt & Liang 2019).
 - **Cosine similarity.** For each occupation, how strongly does its activation point along `v`? If that ranking tracks BLS %-female, the occupation's internal representation is "gendered".
 - **Why not a sparse autoencoder (SAE)?** SAEs decompose activations into many interpretable features, to handle **superposition**: more features than dimensions (Towards Monosemanticity; Scaling Monosemanticity). But SAE sanity-check work shows simple baselines like difference-of-means often match them on targeted tasks. For one known concept, the simple tool is the honest choice.
@@ -68,6 +69,22 @@ flowchart LR
 
 ---
 
+## Lessons from running it (real results, both models)
+- **Massive activations (attention sinks).** In Qwen, single-token occupations at position 1 had activations ~1000× the
+  median token from layer 3 to 25. Any projection or probe read there measured the outlier, not gender. Qwen has no
+  beginning-of-sequence token, so early real words absorb the "sink"; Mistral parks it on `<s>`. Fix: a neutral
+  lead-in sentence before every prompt, plus a check that flags positions whose norm is ≫ the median
+  (`explain.massive_activation_report`). **Always look at activation norms before trusting a projection.**
+- **Off-by-one layers.** The NLA reads the output of block 20, which is `hidden_states[21]` in Hugging Face, because
+  index 0 is the embeddings. The NLA README example said `hidden_states[20]`; the training code settled it. Verify
+  layer conventions in code, not docs.
+- **Neutralise, don't zero.** Steering moves each token to the *midpoint* between the female and male clusters
+  along the direction (`h' = h + (c − h·u)u`), not to 0. Zero isn't neutral, because the model's average
+  activation doesn't sit at the origin.
+- **The precision trade-off.** The same direction also carries legitimate gender ("Mary … *she*"). Notebook 04 tracks
+  explicit-gender accuracy next to bias reduction; a single linear direction may not separate stereotype from
+  grammar, and that's a result, not a failure.
+
 ## Engineering concepts you'll use throughout
 - **Checkpointing** (`checkpoint.py`): atomic writes, a fingerprint of the inputs, and chunked loops that resume after a Colab disconnect. Stale results are refused, never silently reused.
 - **Reproducibility:** fixed seeds, model id + config recorded with every result, deterministic prompt sets.
@@ -88,6 +105,7 @@ flowchart LR
 5. If a random direction reduces the bias by 80% as much as `v`, what do you conclude?
 6. Probe accuracy is 99% at layer 2. Does that mean gender is "decided" at layer 2?
 7. Why counterbalance the A/B order in the CV task?
+8. Why steer to the midpoint between the clusters rather than to zero?
 
 ## Further reading
 Rimsky et al. 2024, *Steering Llama 2 via Contrastive Activation Addition* · Turner et al. 2023, *Activation Addition* · Heimersheim & Nanda 2024, *How to use and interpret activation patching* · Hewitt & Liang 2019, *Designing and Interpreting Probes with Control Tasks* · Belrose et al. 2023, *LEACE* · Bolukbasi et al. 2016, *Man is to Computer Programmer as Woman is to Homemaker?* · Zhao et al. 2018, *WinoBias* · nostalgebraist 2020, *interpreting GPT: the logit lens*.
