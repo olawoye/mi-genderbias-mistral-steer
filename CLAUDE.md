@@ -12,6 +12,7 @@ The sister repo `olawoye/mi-genderbias-qwen-nla` runs the same pipeline on Qwen2
 - All logic lives in `src/mibias/`; notebooks only call functions and plot.
 - Mistral uses a SentencePiece tokenizer: get target token ids **in context** (prefix vs prefix+target), never by encoding `" she"` alone.
 - Build the gender direction only from `prompts.contrast_pairs()`. These contain no occupation words, which keeps the evaluation non-circular.
+- Drive location is set in one place: `DRIVE_BASE` in `config.py` (override: env `MIBIAS_DRIVE_BASE`). Never hardcode Drive paths elsewhere.
 - Every result is written to `cfg.results_dir` (Drive on Colab) as JSON + PNG, with seed and model id recorded; `checkpoint.export_results` copies them into `results/` for committing.
 - Every expensive step goes through `checkpoint.open_run(cfg)`: `cached()` for one-shot steps, `map_chunks()` for loops over prompts. Return numpy, not torch. Never write results with plain `open()`.
 - Local machine is CPU-only: `MIBIAS_SMOKE=1` swaps in a tiny random Mistral (tests the plumbing only). `pytest -q` must pass without downloads.
