@@ -58,6 +58,8 @@ class Config:
 
     # Chosen from notebook 02 (activation patching); None until then.
     steer_layer: int | None = None
+    # Layers swept in notebook 04: projection peak (03) .. before the layer-23 hand-off (02), plus one after.
+    steer_layers: tuple = (10, 12, 16, 19, 22, 24)
 
     seed: int = 0
     # Checkpoints + results go to Drive on Colab. `checkpoint.export_results` copies the
