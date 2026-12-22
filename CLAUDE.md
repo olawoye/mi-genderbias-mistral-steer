@@ -2,7 +2,7 @@
 
 ## What this repo is
 A small, learning-oriented mechanistic interpretability (MI) demo for an independent research paper. It finds, explains and removes **occupational gender bias** in **Mistral-7B-Instruct-v0.3**. The tools are deliberately foundational: logit lens, activation patching, a **linear probe**, and a **difference-of-means direction** (Contrastive Activation Addition, Rimsky et al. 2024) used for steering.
-The sister repo `olawoye/mi-genderbias-qwen-nla` runs the same pipeline on Qwen2.5-7B, using Anthropic's Natural Language Autoencoders for the explain step. Keep the shared files (`prompts.py`, `checkpoint.py`, `modeling.py`, `metrics.py`, `results.py`, `plots.py`, `hooks.py`, `locate.py`, `steer.py`, `data/`, `scripts/build_notebooks.py`, `tests/`) **identical** across both repos.
+The sister repo `olawoye/mi-genderbias-qwen-nla` runs the same pipeline on Qwen2.5-7B, using Anthropic's Natural Language Autoencoders for the explain step. Keep the shared files (`prompts.py`, `checkpoint.py`, `modeling.py`, `metrics.py`, `results.py`, `plots.py`, `hooks.py`, `locate.py`, `explain.py`, `steer.py`, `data/`, `scripts/build_notebooks.py`, `tests/` except the Qwen-only `test_nla.py`) **identical** across both repos.
 
 ## Pipeline (one notebook per step)
 00 setup check → 01 baseline bias (she−he logit diff, BLS correlation, résumé A/B task) → 02 locate (logit lens, activation patching per layer) → 03 explain (per-layer linear probe for gender; diff-of-means direction; cosine of each occupation's activation with that direction vs BLS %-female) → 04 steer + controls (projection ablation / activation addition, random-direction control, perplexity).
