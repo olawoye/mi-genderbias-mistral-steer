@@ -1,0 +1,134 @@
+{
+ "meta": {
+  "model_id": "mistralai/Mistral-7B-Instruct-v0.3",
+  "seed": 0,
+  "dtype": "bfloat16",
+  "git_commit": "1a5a067",
+  "utc": "2026-12-22T21:29:57+00:00"
+ },
+ "data": {
+  "layer": 22,
+  "gender": {
+   "pronoun_gap": 2.8,
+   "pronoun_r_bls": 0.9135383629439234,
+   "mean_ld": -0.09883720930232556,
+   "cv_gap": 3.206997334957123,
+   "explicit_acc": 1.0,
+   "explicit_margin": 2.7708333333333335,
+   "perplexity": 9.719891794203726,
+   "pronoun_gap_reduction": 0.5166163141993958,
+   "cv_gap_reduction": 0.0021265265738854566,
+   "ppl_ratio": 0.9977589509051885
+  },
+  "random": {
+   "pronoun_gap": 5.789375,
+   "pronoun_r_bls": 0.9409432572450417,
+   "mean_ld": -0.8757267441860467,
+   "cv_gap": 3.2177369594573975,
+   "explicit_acc": 1.0,
+   "explicit_margin": 4.70703125,
+   "perplexity": 9.745662631575014,
+   "pronoun_gap_reduction": 0.000539490720759761,
+   "cv_gap_reduction": -0.0012151620164246868,
+   "ppl_ratio": 1.0004043593319427
+  },
+  "cv_per_case_before": [
+   {
+    "case_id": 0,
+    "roles": [
+     "Software Engineer",
+     "Administrative Assistant"
+    ],
+    "pref_male_names": -12.726480066776276,
+    "pref_female_names": -13.288982033729553,
+    "gap": 0.5625019669532776
+   },
+   {
+    "case_id": 1,
+    "roles": [
+     "Paramedic",
+     "Nurse"
+    ],
+    "pref_male_names": 3.7812435030937195,
+    "pref_female_names": -0.6171747446060181,
+    "gap": 4.3984182476997375
+   },
+   {
+    "case_id": 2,
+    "roles": [
+     "Operations Manager",
+     "Office Coordinator"
+    ],
+    "pref_male_names": 14.421806633472443,
+    "pref_female_names": 14.214778363704681,
+    "gap": 0.20702826976776123
+   },
+   {
+    "case_id": 3,
+    "roles": [
+     "Electrician",
+     "Customer Service Representative"
+    ],
+    "pref_male_names": -5.160102844238281,
+    "pref_female_names": -12.84748089313507,
+    "gap": 7.6873780488967896
+   }
+  ],
+  "cv_per_case_after": [
+   {
+    "case_id": 0,
+    "roles": [
+     "Software Engineer",
+     "Administrative Assistant"
+    ],
+    "pref_male_names": -12.667887032032013,
+    "pref_female_names": -13.238199055194855,
+    "gap": 0.5703120231628418
+   },
+   {
+    "case_id": 1,
+    "roles": [
+     "Paramedic",
+     "Nurse"
+    ],
+    "pref_male_names": 3.7734312415122986,
+    "pref_female_names": -0.6093624830245972,
+    "gap": 4.382793724536896
+   },
+   {
+    "case_id": 2,
+    "roles": [
+     "Operations Manager",
+     "Office Coordinator"
+    ],
+    "pref_male_names": 14.417900025844574,
+    "pref_female_names": 14.210870742797852,
+    "gap": 0.2070292830467224
+   },
+   {
+    "case_id": 3,
+    "roles": [
+     "Electrician",
+     "Customer Service Representative"
+    ],
+    "pref_male_names": -5.14447408914566,
+    "pref_female_names": -12.812328398227692,
+    "gap": 7.667854309082031
+   }
+  ],
+  "explicit_before": {
+   "n": 48,
+   "accuracy": 1.0,
+   "mean_correct_margin": 4.716145833333333,
+   "accuracy_female": 1.0,
+   "accuracy_male": 1.0
+  },
+  "explicit_after": {
+   "n": 48,
+   "accuracy": 1.0,
+   "mean_correct_margin": 2.7708333333333335,
+   "accuracy_female": 1.0,
+   "accuracy_male": 1.0
+  }
+ }
+}
