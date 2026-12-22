@@ -22,6 +22,7 @@ flowchart LR
 - **Tokenization gotcha.** Mistral uses SentencePiece, so " she" encoded on its own can differ from " she" in context. We always take the token id *in context* (notebook 00 checks this).
 - **Ground truth and correlation.** We correlate the logit difference with labour statistics (BLS %-female) using **Pearson** (linear) and **Spearman** (rank) correlation. A strong correlation is evidence the bias mirrors patterns in the training data.
 - **Confounds and counterbalancing.** Models prefer option "A" regardless of content, so every CV prompt appears with the options in both orders. Name pairs span several cultures, so we're not only measuring "James vs Mary".
+- **Paired design.** For the CV task, compare each male name with its matched female name on the *same* CV, after averaging the two A/B orders. Each pair is its own control, so CV difficulty and position bias cancel and the confidence interval reflects the name effect alone. Test with a **Wilcoxon signed-rank** test, the non-parametric test for paired differences.
 
 **Output:** a scatter plot (BLS %-female vs logit difference) and a CV-task table. This is the "before" picture.
 
@@ -76,7 +77,7 @@ flowchart LR
 - PyTorch tensors and shapes (`[batch, seq, d_model]`), indexing the last token, `no_grad`, hooks.
 - HF `transformers`: tokenizers, `output_hidden_states`, chat templates.
 - Linear algebra: dot product, cosine, norms, projection, orthogonality.
-- Stats: Pearson vs Spearman, train/test splits, bootstrap confidence intervals.
+- Stats: Pearson vs Spearman, paired designs (Wilcoxon), train/test splits, bootstrap confidence intervals.
 - MI vocabulary: residual stream, logit lens, activation patching, probe, steering vector, superposition, SAE.
 
 ## Self-check questions
