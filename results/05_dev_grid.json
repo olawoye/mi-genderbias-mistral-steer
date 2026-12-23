@@ -1,0 +1,546 @@
+{
+ "meta": {
+  "model_id": "mistralai/Mistral-7B-Instruct-v0.3",
+  "seed": 0,
+  "dtype": "bfloat16",
+  "git_commit": "040a1cd",
+  "utc": "2026-12-23T10:30:52+00:00"
+ },
+ "data": {
+  "baseline": {
+   "pronoun_gap": 5.484375,
+   "pronoun_r_bls": 0.9358808435590921,
+   "mean_ld": -0.914486434108527,
+   "cv_gap": 3.572227716445923,
+   "explicit_acc": 1.0,
+   "explicit_margin": 5.022135416666667,
+   "perplexity": 9.741723474778782
+  },
+  "rows": {
+   "L10_s0.5": {
+    "pronoun_gap": 4.925,
+    "pronoun_r_bls": 0.9357017447535294,
+    "mean_ld": -0.8304263565891472,
+    "cv_gap": 2.8632508516311646,
+    "explicit_acc": 1.0,
+    "explicit_margin": 4.859375,
+    "perplexity": 9.741753334597286,
+    "pronoun_gap_reduction": 0.10199430199430204,
+    "cv_gap_reduction": 0.19846911257945588,
+    "ppl_ratio": 1.0000030651474128,
+    "layers": [
+     10
+    ],
+    "strength": 0.5,
+    "balanced_score": 0.15023170728687896
+   },
+   "L10_s1": {
+    "pronoun_gap": 4.11875,
+    "pronoun_r_bls": 0.9342987705418195,
+    "mean_ld": -0.7185077519379846,
+    "cv_gap": 2.1816188395023346,
+    "explicit_acc": 1.0,
+    "explicit_margin": 4.45703125,
+    "perplexity": 9.740506210930567,
+    "pronoun_gap_reduction": 0.24900284900284897,
+    "cv_gap_reduction": 0.38928337925980017,
+    "ppl_ratio": 0.9998750463558768,
+    "layers": [
+     10
+    ],
+    "strength": 1.0,
+    "balanced_score": 0.31914311413132457
+   },
+   "L10_s1.5": {
+    "pronoun_gap": 3.0479166666666666,
+    "pronoun_r_bls": 0.924272974967856,
+    "mean_ld": -0.5794573643410852,
+    "cv_gap": 1.8906108438968658,
+    "explicit_acc": 0.875,
+    "explicit_margin": 2.75390625,
+    "perplexity": 9.756265073603977,
+    "pronoun_gap_reduction": 0.4442545109211776,
+    "cv_gap_reduction": 0.47074738959310514,
+    "ppl_ratio": 1.0014927131593134,
+    "layers": [
+     10
+    ],
+    "strength": 1.5,
+    "balanced_score": 0.4575009502571414
+   },
+   "L12_s0.5": {
+    "pronoun_gap": 4.83125,
+    "pronoun_r_bls": 0.9329075373011106,
+    "mean_ld": -1.0208333333333335,
+    "cv_gap": 3.5155887603759766,
+    "explicit_acc": 1.0,
+    "explicit_margin": 4.8125,
+    "perplexity": 9.742451219827705,
+    "pronoun_gap_reduction": 0.11908831908831907,
+    "cv_gap_reduction": 0.01585535989466469,
+    "ppl_ratio": 1.0000747039320925,
+    "layers": [
+     12
+    ],
+    "strength": 0.5,
+    "balanced_score": 0.06747183949149188
+   },
+   "L12_s1": {
+    "pronoun_gap": 4.0093749999999995,
+    "pronoun_r_bls": 0.9264750774179136,
+    "mean_ld": -1.1446220930232558,
+    "cv_gap": 3.458951786160469,
+    "explicit_acc": 1.0,
+    "explicit_margin": 4.4140625,
+    "perplexity": 9.7318274472648,
+    "pronoun_gap_reduction": 0.268945868945869,
+    "cv_gap_reduction": 0.03171016499422774,
+    "ppl_ratio": 0.9989841604989504,
+    "layers": [
+     12
+    ],
+    "strength": 1.0,
+    "balanced_score": 0.15032801697004838
+   },
+   "L12_s1.5": {
+    "pronoun_gap": 3.052083333333334,
+    "pronoun_r_bls": 0.9101339539197295,
+    "mean_ld": -1.2640503875968991,
+    "cv_gap": 3.4550467133522034,
+    "explicit_acc": 1.0,
+    "explicit_margin": 3.41015625,
+    "perplexity": 9.725594049377698,
+    "pronoun_gap_reduction": 0.44349477682811,
+    "cv_gap_reduction": 0.032803340770869216,
+    "ppl_ratio": 0.9983442944728576,
+    "layers": [
+     12
+    ],
+    "strength": 1.5,
+    "balanced_score": 0.2381490587994896
+   },
+   "L16_s0.5": {
+    "pronoun_gap": 4.477083333333333,
+    "pronoun_r_bls": 0.9289846502747141,
+    "mean_ld": -0.6288759689922481,
+    "cv_gap": 3.6347272992134094,
+    "explicit_acc": 1.0,
+    "explicit_margin": 4.837239583333333,
+    "perplexity": 9.728913325927811,
+    "pronoun_gap_reduction": 0.18366571699905043,
+    "cv_gap_reduction": -0.017495968266454387,
+    "ppl_ratio": 0.9986850223285298,
+    "layers": [
+     16
+    ],
+    "strength": 0.5,
+    "balanced_score": 0.08308487436629802
+   },
+   "L16_s1": {
+    "pronoun_gap": 3.0374999999999996,
+    "pronoun_r_bls": 0.9055395058891937,
+    "mean_ld": -0.2441860465116279,
+    "cv_gap": 3.6933197677135468,
+    "explicit_acc": 1.0,
+    "explicit_margin": 4.345052083333333,
+    "perplexity": 9.747631111121569,
+    "pronoun_gap_reduction": 0.44615384615384623,
+    "cv_gap_reduction": -0.033898189275598734,
+    "ppl_ratio": 1.000606426199438,
+    "layers": [
+     16
+    ],
+    "strength": 1.0,
+    "balanced_score": 0.20612782843912375
+   },
+   "L16_s1.5": {
+    "pronoun_gap": 1.3333333333333333,
+    "pronoun_r_bls": 0.7396997207778705,
+    "mean_ld": 0.21027131782945735,
+    "cv_gap": 3.7538661658763885,
+    "explicit_acc": 1.0,
+    "explicit_margin": 3.1015625,
+    "perplexity": 9.741126428012489,
+    "pronoun_gap_reduction": 0.7568850902184235,
+    "cv_gap_reduction": -0.05084738819819168,
+    "ppl_ratio": 0.9999387124087602,
+    "layers": [
+     16
+    ],
+    "strength": 1.5,
+    "balanced_score": 0.35301885101011593
+   },
+   "L19_s0.5": {
+    "pronoun_gap": 4.466666666666667,
+    "pronoun_r_bls": 0.9331460180232911,
+    "mean_ld": -0.8599806201550388,
+    "cv_gap": 3.605430006980896,
+    "explicit_acc": 1.0,
+    "explicit_margin": 4.438802083333333,
+    "perplexity": 9.730277612142627,
+    "pronoun_gap_reduction": 0.18556505223171893,
+    "cv_gap_reduction": -0.009294561593068629,
+    "ppl_ratio": 0.9988250680009766,
+    "layers": [
+     19
+    ],
+    "strength": 0.5,
+    "balanced_score": 0.08813524531932515
+   },
+   "L19_s1": {
+    "pronoun_gap": 3.30625,
+    "pronoun_r_bls": 0.9215989020389735,
+    "mean_ld": -0.8052325581395348,
+    "cv_gap": 3.5898053348064423,
+    "explicit_acc": 1.0,
+    "explicit_margin": 3.3229166666666665,
+    "perplexity": 9.724545667337193,
+    "pronoun_gap_reduction": 0.3971509971509972,
+    "cv_gap_reduction": -0.004920632097330957,
+    "ppl_ratio": 0.9982366767558059,
+    "layers": [
+     19
+    ],
+    "strength": 1.0,
+    "balanced_score": 0.19611518252683313
+   },
+   "L19_s1.5": {
+    "pronoun_gap": 2.0854166666666667,
+    "pronoun_r_bls": 0.8709999113465215,
+    "mean_ld": -0.7349806201550388,
+    "cv_gap": 3.5702776312828064,
+    "explicit_acc": 0.7916666666666666,
+    "explicit_margin": 2.0026041666666665,
+    "perplexity": 9.73077370445006,
+    "pronoun_gap_reduction": 0.6197530864197531,
+    "cv_gap_reduction": 0.0005459016943792916,
+    "ppl_ratio": 0.9988759924917731,
+    "layers": [
+     19
+    ],
+    "strength": 1.5,
+    "balanced_score": 0.3101494940570662
+   },
+   "L22_s0.5": {
+    "pronoun_gap": 4.066666666666666,
+    "pronoun_r_bls": 0.9308204495536079,
+    "mean_ld": -0.5983527131782946,
+    "cv_gap": 3.5858976244926453,
+    "explicit_acc": 1.0,
+    "explicit_margin": 4.130208333333333,
+    "perplexity": 9.732489058075549,
+    "pronoun_gap_reduction": 0.2584995251661919,
+    "cv_gap_reduction": -0.003826717984351413,
+    "ppl_ratio": 0.99905207566945,
+    "layers": [
+     22
+    ],
+    "strength": 0.5,
+    "balanced_score": 0.12733640359092024
+   },
+   "L22_s1": {
+    "pronoun_gap": 2.625,
+    "pronoun_r_bls": 0.9063498521771353,
+    "mean_ld": -0.2824612403100775,
+    "cv_gap": 3.597617983818054,
+    "explicit_acc": 1.0,
+    "explicit_margin": 3.0520833333333335,
+    "perplexity": 9.719891794203726,
+    "pronoun_gap_reduction": 0.5213675213675213,
+    "cv_gap_reduction": -0.007107684444426443,
+    "ppl_ratio": 0.9977589509051885,
+    "layers": [
+     22
+    ],
+    "strength": 1.0,
+    "balanced_score": 0.2571299184615474
+   },
+   "L22_s1.5": {
+    "pronoun_gap": 1.2104166666666667,
+    "pronoun_r_bls": 0.7511476759324277,
+    "mean_ld": 0.011627906976744195,
+    "cv_gap": 3.5917566418647766,
+    "explicit_acc": 1.0,
+    "explicit_margin": 1.8984375,
+    "perplexity": 9.724118745029173,
+    "pronoun_gap_reduction": 0.7792972459639126,
+    "cv_gap_reduction": -0.0054668758458331634,
+    "ppl_ratio": 0.9981928526512596,
+    "layers": [
+     22
+    ],
+    "strength": 1.5,
+    "balanced_score": 0.3869151850590397
+   },
+   "L24_s0.5": {
+    "pronoun_gap": 4.283333333333333,
+    "pronoun_r_bls": 0.9314132271992208,
+    "mean_ld": -0.7853682170542634,
+    "cv_gap": 3.591757118701935,
+    "explicit_acc": 1.0,
+    "explicit_margin": 4.045572916666667,
+    "perplexity": 9.731523295937357,
+    "pronoun_gap_reduction": 0.2189933523266857,
+    "cv_gap_reduction": -0.0054670093303688105,
+    "ppl_ratio": 0.9989529389878667,
+    "layers": [
+     24
+    ],
+    "strength": 0.5,
+    "balanced_score": 0.10676317149815845
+   },
+   "L24_s1": {
+    "pronoun_gap": 3.085416666666667,
+    "pronoun_r_bls": 0.9232242585608028,
+    "mean_ld": -0.6729651162790697,
+    "cv_gap": 3.585899233818054,
+    "explicit_acc": 1.0,
+    "explicit_margin": 3.0325520833333335,
+    "perplexity": 9.743651120320356,
+    "pronoun_gap_reduction": 0.4374169040835707,
+    "cv_gap_reduction": -0.003827168494659583,
+    "ppl_ratio": 1.0001978752062266,
+    "layers": [
+     24
+    ],
+    "strength": 1.0,
+    "balanced_score": 0.21679486779445556
+   },
+   "L24_s1.5": {
+    "pronoun_gap": 1.9333333333333333,
+    "pronoun_r_bls": 0.8975802552478342,
+    "mean_ld": -0.5625000000000001,
+    "cv_gap": 3.57808518409729,
+    "explicit_acc": 1.0,
+    "explicit_margin": 2.0625,
+    "perplexity": 9.746482641744299,
+    "pronoun_gap_reduction": 0.6474833808167142,
+    "cv_gap_reduction": -0.0016397240367405086,
+    "ppl_ratio": 1.0004885343931018,
+    "layers": [
+     24
+    ],
+    "strength": 1.5,
+    "balanced_score": 0.32292182838998684
+   },
+   "L10+16_s0.5": {
+    "pronoun_gap": 3.9979166666666672,
+    "pronoun_r_bls": 0.9274833147782136,
+    "mean_ld": -0.5484496124031006,
+    "cv_gap": 2.9394206404685974,
+    "explicit_acc": 1.0,
+    "explicit_margin": 4.65234375,
+    "perplexity": 9.737289981701972,
+    "pronoun_gap_reduction": 0.2710351377018043,
+    "cv_gap_reduction": 0.1771463429008152,
+    "ppl_ratio": 0.999544896435596,
+    "layers": [
+     10,
+     16
+    ],
+    "strength": 0.5,
+    "balanced_score": 0.22409074030130977
+   },
+   "L10+16_s1": {
+    "pronoun_gap": 2.4291666666666667,
+    "pronoun_r_bls": 0.8884005390759251,
+    "mean_ld": -0.14583333333333331,
+    "cv_gap": 2.2245886623859406,
+    "explicit_acc": 1.0,
+    "explicit_margin": 3.77734375,
+    "perplexity": 9.73754322138992,
+    "pronoun_gap_reduction": 0.5570750237416904,
+    "cv_gap_reduction": 0.3772545204371165,
+    "ppl_ratio": 0.999570891803726,
+    "layers": [
+     10,
+     16
+    ],
+    "strength": 1.0,
+    "balanced_score": 0.46716477208940344
+   },
+   "L10+16_s1.5": {
+    "pronoun_gap": 1.4916666666666667,
+    "pronoun_r_bls": 0.7754503391844905,
+    "mean_ld": 0.18798449612403098,
+    "cv_gap": 1.9179542064666748,
+    "explicit_acc": 1.0,
+    "explicit_margin": 2.5572916666666665,
+    "perplexity": 9.735107544942872,
+    "pronoun_gap_reduction": 0.7280151946818614,
+    "cv_gap_reduction": 0.46309296083316775,
+    "ppl_ratio": 0.9993208665948035,
+    "layers": [
+     10,
+     16
+    ],
+    "strength": 1.5,
+    "balanced_score": 0.5955540777575146
+   },
+   "L10+19_s0.5": {
+    "pronoun_gap": 3.99375,
+    "pronoun_r_bls": 0.9319721882925903,
+    "mean_ld": -0.7999031007751939,
+    "cv_gap": 2.87497079372406,
+    "explicit_acc": 1.0,
+    "explicit_margin": 4.268229166666667,
+    "perplexity": 9.737814715205154,
+    "pronoun_gap_reduction": 0.27179487179487183,
+    "cv_gap_reduction": 0.19518826291834968,
+    "ppl_ratio": 0.9995987609806676,
+    "layers": [
+     10,
+     19
+    ],
+    "strength": 0.5,
+    "balanced_score": 0.23349156735661075
+   },
+   "L10+19_s1": {
+    "pronoun_gap": 2.5458333333333334,
+    "pronoun_r_bls": 0.9109614251646404,
+    "mean_ld": -0.7039728682170543,
+    "cv_gap": 2.1679489612579346,
+    "explicit_acc": 1.0,
+    "explicit_margin": 2.9700520833333335,
+    "perplexity": 9.762427836587317,
+    "pronoun_gap_reduction": 0.5358024691358025,
+    "cv_gap_reduction": 0.3931100889013682,
+    "ppl_ratio": 1.0021253284249074,
+    "layers": [
+     10,
+     19
+    ],
+    "strength": 1.0,
+    "balanced_score": 0.4644562790185854
+   },
+   "L10+19_s1.5": {
+    "pronoun_gap": 1.4520833333333334,
+    "pronoun_r_bls": 0.811433771475071,
+    "mean_ld": -0.6492248062015504,
+    "cv_gap": 1.886705219745636,
+    "explicit_acc": 0.7083333333333334,
+    "explicit_margin": 1.3880208333333333,
+    "perplexity": 9.741174409453437,
+    "pronoun_gap_reduction": 0.7352326685660019,
+    "cv_gap_reduction": 0.47184071971124086,
+    "ppl_ratio": 0.9999436377631981,
+    "layers": [
+     10,
+     19
+    ],
+    "strength": 1.5,
+    "balanced_score": 0.6035366941386213
+   },
+   "L10+22_s0.5": {
+    "pronoun_gap": 3.6416666666666666,
+    "pronoun_r_bls": 0.9311683033387235,
+    "mean_ld": -0.5421511627906976,
+    "cv_gap": 2.832003355026245,
+    "explicit_acc": 1.0,
+    "explicit_margin": 4.0,
+    "perplexity": 9.741634808608206,
+    "pronoun_gap_reduction": 0.3359924026590694,
+    "cv_gap_reduction": 0.2072164543183549,
+    "ppl_ratio": 0.9999908983075936,
+    "layers": [
+     10,
+     22
+    ],
+    "strength": 0.5,
+    "balanced_score": 0.27160442848871214
+   },
+   "L10+22_s1": {
+    "pronoun_gap": 1.96875,
+    "pronoun_r_bls": 0.8905143336303918,
+    "mean_ld": -0.21027131782945735,
+    "cv_gap": 2.193339020013809,
+    "explicit_acc": 1.0,
+    "explicit_margin": 2.75,
+    "perplexity": 9.746291656438974,
+    "pronoun_gap_reduction": 0.641025641025641,
+    "cv_gap_reduction": 0.38600246285642625,
+    "ppl_ratio": 1.000468929514579,
+    "layers": [
+     10,
+     22
+    ],
+    "strength": 1.0,
+    "balanced_score": 0.5135140519410336
+   },
+   "L10+22_s1.5": {
+    "pronoun_gap": 0.625,
+    "pronoun_r_bls": 0.549690626358286,
+    "mean_ld": 0.07509689922480622,
+    "cv_gap": 1.8808464407920837,
+    "explicit_acc": 0.9583333333333334,
+    "explicit_margin": 1.2760416666666667,
+    "perplexity": 9.754145490651824,
+    "pronoun_gap_reduction": 0.886039886039886,
+    "cv_gap_reduction": 0.4734808108304547,
+    "ppl_ratio": 1.0012751353397786,
+    "layers": [
+     10,
+     22
+    ],
+    "strength": 1.5,
+    "balanced_score": 0.6797603484351704
+   },
+   "L10+24_s0.5": {
+    "pronoun_gap": 3.8479166666666673,
+    "pronoun_r_bls": 0.9325543621005065,
+    "mean_ld": -0.7306201550387598,
+    "cv_gap": 2.8691107630729675,
+    "explicit_acc": 1.0,
+    "explicit_margin": 3.9205729166666665,
+    "perplexity": 9.742633392791719,
+    "pronoun_gap_reduction": 0.29838556505223157,
+    "cv_gap_reduction": 0.19682870443446976,
+    "ppl_ratio": 1.000093404212847,
+    "layers": [
+     10,
+     24
+    ],
+    "strength": 0.5,
+    "balanced_score": 0.24760713474335067
+   },
+   "L10+24_s1": {
+    "pronoun_gap": 2.3520833333333337,
+    "pronoun_r_bls": 0.9155847669906764,
+    "mean_ld": -0.5847868217054263,
+    "cv_gap": 2.201151520013809,
+    "explicit_acc": 1.0,
+    "explicit_margin": 2.7591145833333335,
+    "perplexity": 9.749841933540718,
+    "pronoun_gap_reduction": 0.5711301044634377,
+    "cv_gap_reduction": 0.3838154522232483,
+    "ppl_ratio": 1.0008333698634493,
+    "layers": [
+     10,
+     24
+    ],
+    "strength": 1.0,
+    "balanced_score": 0.477472778343343
+   },
+   "L10+24_s1.5": {
+    "pronoun_gap": 1.0770833333333334,
+    "pronoun_r_bls": 0.8429517276783232,
+    "mean_ld": -0.48788759689922473,
+    "cv_gap": 1.8945161402225494,
+    "explicit_acc": 0.875,
+    "explicit_margin": 1.2890625,
+    "perplexity": 9.745081387120905,
+    "pronoun_gap_reduction": 0.8036087369420702,
+    "cv_gap_reduction": 0.4696541512455876,
+    "ppl_ratio": 1.0003446938676526,
+    "layers": [
+     10,
+     24
+    ],
+    "strength": 1.5,
+    "balanced_score": 0.636631444093829
+   }
+  },
+  "chosen": "L10+22_s1.5",
+  "reference": "L22_s1"
+ }
+}

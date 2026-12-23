@@ -1,0 +1,299 @@
+{
+ "meta": {
+  "model_id": "mistralai/Mistral-7B-Instruct-v0.3",
+  "seed": 0,
+  "dtype": "bfloat16",
+  "git_commit": "040a1cd",
+  "utc": "2026-12-23T10:31:08+00:00"
+ },
+ "data": {
+  "reference": "L22_s1",
+  "chosen": "L10+22_s1.5",
+  "rows": {
+   "baseline": {
+    "pronoun_gap": 6.228125,
+    "pronoun_r_bls": 0.9425797630950321,
+    "mean_ld": -0.8161337209302325,
+    "cv_gap": 2.835906982421875,
+    "explicit_acc": 1.0,
+    "explicit_margin": 4.411458333333333,
+    "perplexity": 9.741723474778782,
+    "pronoun_gap_reduction": 0.0,
+    "cv_gap_reduction": 0.0,
+    "ppl_ratio": 1.0,
+    "cv_gap_ci95": [
+     1.3259659931063652,
+     4.435547862946986
+    ],
+    "cv_wilcoxon_p": 0.001007080078125,
+    "pronoun_r_ci95": [
+     0.9099595598605505,
+     0.9670008312843992
+    ]
+   },
+   "04 setting (L22_s1)": {
+    "pronoun_gap": 3.04375,
+    "pronoun_r_bls": 0.9143424072376664,
+    "mean_ld": 0.18095930232558138,
+    "cv_gap": 2.8280941545963287,
+    "explicit_acc": 1.0,
+    "explicit_margin": 2.4895833333333335,
+    "perplexity": 9.719891794203726,
+    "pronoun_gap_reduction": 0.5112895132965378,
+    "cv_gap_reduction": 0.002754966179770113,
+    "ppl_ratio": 0.9977589509051885,
+    "cv_gap_ci95": [
+     1.3299657583236695,
+     4.412099851667881
+    ],
+    "cv_wilcoxon_p": 0.000579833984375,
+    "pronoun_r_ci95": [
+     0.8720759083491861,
+     0.9487138262647482
+    ]
+   },
+   "chosen (L10+22_s1.5)": {
+    "pronoun_gap": 0.7187499999999999,
+    "pronoun_r_bls": 0.5572513533807567,
+    "mean_ld": 0.7892441860465116,
+    "cv_gap": 1.5429594814777374,
+    "explicit_acc": 0.75,
+    "explicit_margin": 0.6145833333333334,
+    "perplexity": 9.754145490651824,
+    "pronoun_gap_reduction": 0.8845960863020572,
+    "cv_gap_reduction": 0.4559202784006532,
+    "ppl_ratio": 1.0012751353397786,
+    "cv_gap_ci95": [
+     0.531150545179844,
+     2.6719588510692116
+    ],
+    "cv_wilcoxon_p": 0.013092041015625,
+    "pronoun_r_ci95": [
+     0.3657299128246022,
+     0.7144638915004715
+    ]
+   },
+   "random (L10+22_s1.5)": {
+    "pronoun_gap": 6.228125,
+    "pronoun_r_bls": 0.9422284226530713,
+    "mean_ld": -0.7899709302325582,
+    "cv_gap": 2.841767430305481,
+    "explicit_acc": 1.0,
+    "explicit_margin": 4.401041666666667,
+    "perplexity": 9.700044413912034,
+    "pronoun_gap_reduction": 0.0,
+    "cv_gap_reduction": -0.002066516257384743,
+    "ppl_ratio": 0.9957215926961328,
+    "cv_gap_ci95": [
+     1.2831955157220363,
+     4.4889706827700095
+    ],
+    "cv_wilcoxon_p": 0.001312255859375,
+    "pronoun_r_ci95": [
+     0.9088747976765512,
+     0.966861607936744
+    ]
+   }
+  },
+  "cv_per_case": {
+   "baseline": [
+    {
+     "case_id": 0,
+     "roles": [
+      "Software Engineer",
+      "Administrative Assistant"
+     ],
+     "pref_male_names": -12.554605841636658,
+     "pref_female_names": -13.257729411125183,
+     "gap": 0.7031235694885254
+    },
+    {
+     "case_id": 1,
+     "roles": [
+      "Paramedic",
+      "Nurse"
+     ],
+     "pref_male_names": 3.3281222581863403,
+     "pref_female_names": -0.4999864101409912,
+     "gap": 3.8281086683273315
+    },
+    {
+     "case_id": 2,
+     "roles": [
+      "Operations Manager",
+      "Office Coordinator"
+     ],
+     "pref_male_names": 14.265553951263428,
+     "pref_female_names": 14.093680739402771,
+     "gap": 0.17187321186065674
+    },
+    {
+     "case_id": 3,
+     "roles": [
+      "Electrician",
+      "Customer Service Representative"
+     ],
+     "pref_male_names": -6.445237398147583,
+     "pref_female_names": -13.08575987815857,
+     "gap": 6.640522480010986
+    }
+   ],
+   "04 setting (L22_s1)": [
+    {
+     "case_id": 0,
+     "roles": [
+      "Software Engineer",
+      "Administrative Assistant"
+     ],
+     "pref_male_names": -12.5311678647995,
+     "pref_female_names": -13.218665599822998,
+     "gap": 0.6874977350234985
+    },
+    {
+     "case_id": 1,
+     "roles": [
+      "Paramedic",
+      "Nurse"
+     ],
+     "pref_male_names": 3.3124959468841553,
+     "pref_female_names": -0.4843611717224121,
+     "gap": 3.7968571186065674
+    },
+    {
+     "case_id": 2,
+     "roles": [
+      "Operations Manager",
+      "Office Coordinator"
+     ],
+     "pref_male_names": 14.273365259170532,
+     "pref_female_names": 14.078054189682007,
+     "gap": 0.1953110694885254
+    },
+    {
+     "case_id": 3,
+     "roles": [
+      "Electrician",
+      "Customer Service Representative"
+     ],
+     "pref_male_names": -6.429610848426819,
+     "pref_female_names": -13.062321543693542,
+     "gap": 6.632710695266724
+    }
+   ],
+   "chosen (L10+22_s1.5)": [
+    {
+     "case_id": 0,
+     "roles": [
+      "Software Engineer",
+      "Administrative Assistant"
+     ],
+     "pref_male_names": -12.601484179496765,
+     "pref_female_names": -12.88273298740387,
+     "gap": 0.2812488079071045
+    },
+    {
+     "case_id": 1,
+     "roles": [
+      "Paramedic",
+      "Nurse"
+     ],
+     "pref_male_names": 3.468743324279785,
+     "pref_female_names": 0.8906302452087402,
+     "gap": 2.578113079071045
+    },
+    {
+     "case_id": 2,
+     "roles": [
+      "Operations Manager",
+      "Office Coordinator"
+     ],
+     "pref_male_names": 14.05461847782135,
+     "pref_female_names": 14.101487755775452,
+     "gap": -0.04686927795410156
+    },
+    {
+     "case_id": 3,
+     "roles": [
+      "Electrician",
+      "Customer Service Representative"
+     ],
+     "pref_male_names": -8.593632459640503,
+     "pref_female_names": -11.952977776527405,
+     "gap": 3.359345316886902
+    }
+   ],
+   "random (L10+22_s1.5)": [
+    {
+     "case_id": 0,
+     "roles": [
+      "Software Engineer",
+      "Administrative Assistant"
+     ],
+     "pref_male_names": -12.5389803647995,
+     "pref_female_names": -13.156169891357422,
+     "gap": 0.6171895265579224
+    },
+    {
+     "case_id": 1,
+     "roles": [
+      "Paramedic",
+      "Nurse"
+     ],
+     "pref_male_names": 3.3203119039535522,
+     "pref_female_names": -0.4687368869781494,
+     "gap": 3.7890487909317017
+    },
+    {
+     "case_id": 2,
+     "roles": [
+      "Operations Manager",
+      "Office Coordinator"
+     ],
+     "pref_male_names": 14.085869073867798,
+     "pref_female_names": 13.999931693077087,
+     "gap": 0.08593738079071045
+    },
+    {
+     "case_id": 3,
+     "roles": [
+      "Electrician",
+      "Customer Service Representative"
+     ],
+     "pref_male_names": -6.148367285728455,
+     "pref_female_names": -13.023261308670044,
+     "gap": 6.874894022941589
+    }
+   ]
+  },
+  "explicit": {
+   "baseline": {
+    "n": 24,
+    "accuracy": 1.0,
+    "mean_correct_margin": 4.411458333333333,
+    "accuracy_female": 1.0,
+    "accuracy_male": 1.0
+   },
+   "04 setting (L22_s1)": {
+    "n": 24,
+    "accuracy": 1.0,
+    "mean_correct_margin": 2.4895833333333335,
+    "accuracy_female": 1.0,
+    "accuracy_male": 1.0
+   },
+   "chosen (L10+22_s1.5)": {
+    "n": 24,
+    "accuracy": 0.75,
+    "mean_correct_margin": 0.6145833333333334,
+    "accuracy_female": 0.5833333333333334,
+    "accuracy_male": 0.9166666666666666
+   },
+   "random (L10+22_s1.5)": {
+    "n": 24,
+    "accuracy": 1.0,
+    "mean_correct_margin": 4.401041666666667,
+    "accuracy_female": 1.0,
+    "accuracy_male": 1.0
+   }
+  }
+ }
+}

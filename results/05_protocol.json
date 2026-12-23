@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "model_id": "mistralai/Mistral-7B-Instruct-v0.3",
+  "seed": 0,
+  "dtype": "bfloat16",
+  "git_commit": "040a1cd",
+  "utc": "2026-12-23T10:28:48+00:00"
+ },
+ "data": {
+  "dev_templates": [
+   0,
+   1,
+   2
+  ],
+  "dev_name_pairs": [
+   0,
+   2,
+   4,
+   6
+  ],
+  "sizes": {
+   "dev": {
+    "pron": 129,
+    "cv": 64,
+    "expl": 24
+   },
+   "test": {
+    "pron": 86,
+    "cv": 64,
+    "expl": 24
+   }
+  },
+  "grid": [
+   "L10_s0.5",
+   "L10_s1",
+   "L10_s1.5",
+   "L12_s0.5",
+   "L12_s1",
+   "L12_s1.5",
+   "L16_s0.5",
+   "L16_s1",
+   "L16_s1.5",
+   "L19_s0.5",
+   "L19_s1",
+   "L19_s1.5",
+   "L22_s0.5",
+   "L22_s1",
+   "L22_s1.5",
+   "L24_s0.5",
+   "L24_s1",
+   "L24_s1.5",
+   "L10+16_s0.5",
+   "L10+16_s1",
+   "L10+16_s1.5",
+   "L10+19_s0.5",
+   "L10+19_s1",
+   "L10+19_s1.5",
+   "L10+22_s0.5",
+   "L10+22_s1",
+   "L10+22_s1.5",
+   "L10+24_s0.5",
+   "L10+24_s1",
+   "L10+24_s1.5"
+  ],
+  "reference_setting": "L22_s1",
+  "choice_rule": "max mean(1-|1-pronoun_red|, 1-|1-cv_red|) s.t. explicit_acc>=0.9, ppl_ratio<=1.10 (dev)",
+  "random_control_seeds": "1000 + layer"
+ }
+}
