@@ -5,7 +5,7 @@ A small, learning-oriented mechanistic interpretability (MI) demo for an indepen
 The sister repo `olawoye/mi-genderbias-qwen-nla` runs the same pipeline on Qwen2.5-7B, using Anthropic's Natural Language Autoencoders for the explain step. Keep the shared files (`prompts.py`, `checkpoint.py`, `modeling.py`, `metrics.py`, `results.py`, `plots.py`, `hooks.py`, `locate.py`, `explain.py`, `steer.py`, `data/`, `scripts/build_notebooks.py`, `tests/` except the Qwen-only `test_nla.py`) **identical** across both repos.
 
 ## Pipeline (one notebook per step)
-00 setup check → 01 baseline bias (she−he logit diff, BLS correlation, résumé A/B task) → 02 locate (logit lens, activation patching per layer) → 03 explain (per-layer linear probe for gender; diff-of-means direction; cosine of each occupation's activation with that direction vs BLS %-female) → 04 steer + controls (projection ablation / activation addition, random-direction control, perplexity).
+00 setup check → 01 baseline bias (she−he logit diff, BLS correlation, résumé A/B task) → 02 locate (logit lens, activation patching per layer) → 03 explain (per-layer linear probe for gender; diff-of-means direction; cosine of each occupation's activation with that direction vs BLS %-female) → 04 steer + controls (projection ablation / activation addition, random-direction control, perplexity) → 05 follow-up (separate from 04, pre-registered: early+late layers × strength β, dev/test split via `steer.dev_test_split`, choice by `steer.pick_balanced` on dev, report on test with a random control).
 
 ## Rules
 - Use plain PyTorch forward hooks on HF `transformers` models, not TransformerLens or nnsight. Writing the hooks by hand is the point.
